@@ -1,2 +1,2 @@
 # JS101
-LaunchSchool! JS101 Programming Foundations with JavaScript
+JS101 Programming Foundations with JavaScript
